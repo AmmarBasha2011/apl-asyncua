@@ -1,0 +1,18 @@
+{
+  "name": "asyncua",
+  "version": "1.0.0",
+  "title": "مكتبة asyncua للغة APL",
+  "description": "بروتوكول OPC UA. كلمات عربية للغة APL تلف حزمة asyncua.",
+  "entry": "asyncua_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asyncua"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncua"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncua"
+}
